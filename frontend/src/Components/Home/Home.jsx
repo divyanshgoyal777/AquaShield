@@ -1,165 +1,218 @@
-import React from 'react'
+import React from "react";
 import { FaHandHoldingWater } from "react-icons/fa";
 import { LuVegan } from "react-icons/lu";
-import { RiCopperCoinFill } from "react-icons/ri";
-import Photo from '../../../public/photo.jpg'
-import { RiNumber1 } from "react-icons/ri";
-import { RiNumber2 } from "react-icons/ri";
-import { RiNumber3 } from "react-icons/ri";
-import { RiNumber4 } from "react-icons/ri";
-
+import {
+  RiCopperCoinFill,
+  RiNumber1,
+  RiNumber2,
+  RiNumber3,
+  RiNumber4,
+} from "react-icons/ri";
+import Photo from "../../../public/photo.jpg";
 
 const Home = () => {
   return (
-    <div className='  mt-20'>
-      <div className='flex flex-col sm:flex-row px-5 sm:px-20 justify-between'>
-      <div className='w-full sm:w-[50%] flex flex-col items-start justify-center'>
-        <h1 className='text-4xl sm:text-5xl font-bold leading-14'>AquaShield: Smart Water Purification and Distribution System</h1>
-        <p className='mt-5 '>Water mismanagement and contamination pose significant challenges
-           to public health and daily life. Traditional water systems often lack real-time monitoring,
-            leading to wastage, contamination, and supply shortages.
+    <div className="mt-20 px-6 sm:px-16">
+      <div className="flex flex-col sm:flex-row justify-between items-center">
+        <div className="w-full sm:w-[50%]">
+          <h1 className="text-4xl sm:text-5xl font-bold leading-tight text-gray-800">
+            AquaShield: Smart Water Purification and Distribution System
+          </h1>
+          <p className="mt-5 text-gray-600">
+            Water mismanagement and contamination pose significant challenges to
+            public health and daily life. Traditional water systems often lack
+            real-time monitoring, leading to wastage, contamination, and supply
+            shortages.
+          </p>
+        </div>
+        <img
+          src={Photo}
+          alt="AquaShield"
+          className="w-[80%] sm:w-[40%] rounded-2xl shadow-lg mt-5 sm:mt-0"
+        />
+      </div>
+
+      <div className="bg-gradient-to-r from-blue-50 to-blue-50 py-16 mt-24 rounded-2xl px-8 shadow-lg">
+        <h1 className="text-4xl font-extrabold text-center text-blue-900">
+          Why Choose <span className="text-blue-600">AquaShield?</span>
+        </h1>
+        <p className="mt-6 text-gray-700 text-lg text-center max-w-3xl mx-auto leading-relaxed">
+          AquaShield revolutionizes water purification with advanced{" "}
+          <strong>RO, UV, and UF technology</strong>, ensuring
+          <span className="text-blue-600 font-semibold">
+            {" "}
+            100% safe, healthy drinking water
+          </span>{" "}
+          while retaining
+          <span className="text-blue-600 font-semibold">
+            {" "}
+            essential minerals
+          </span>
+          .
         </p>
-      </div>
-      <div>
-        <img src={Photo} alt="" className='w-[35vw] rounded-4xl hidden sm:block'/>
-      </div>
-      </div>
 
-     <div className='bg-white py-10 mt-36 mx-5 sm:mx-20 rounded-2xl px-5 shadow-md'>
-         <h1 className='text-3xl font-bold text-center'>Why Choose AquaShiled?</h1>
-         <p className='mt-5'>
-         AquaShiled, a pioneer in water purification, brings you advanced RO, UV, and UF
-          technology to ensure 100% safe and healthy drinking water. With innovative features
-           like Active Copper Technology, Mineral Guard, and Smart Purification, our purifiers 
-           retain essential minerals while eliminating harmful contaminants.
-         </p>
-         <div>
-          <ul className='list-none mt-3 '>
-            <li>✅ Removes 99.9% of bacteria, viruses & heavy metals            </li>
-            <li>✅ Smart Taste Adjuster (MTDS) for better taste            </li>
-            <li>✅ Advanced RO+UV+UF purification for every water type</li>
-            <li>✅ Trusted by millions & recommended by IMA</li>
-          </ul>
-         </div>
-     </div>
-
-     <div className='mt-28 mx-12'>
-      <h1 className='text-4xl font-semibold text-center'>Our Water Purifiers</h1>
-        
-      <div className='mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 items-center justify-evenly gap-7'>
-        <div className='flex flex-col items-center bg-[#023347] gap-3 py-3 px-3 rounded-2xl '>
-          <div className=''><FaHandHoldingWater size={50} color='#8aa0a9'/></div>
-          <h1 className='text-2xl font-semibold text-[#e0eded]'>RO Water Purifiers</h1>
-          <p className=' text-center text-[#afced5]'>Reverse Osmosis (RO) purification removes dissolved salts,
-             heavy metals, and harmful chemicals.</p>
-        </div>
-
-        <div className='flex flex-col items-center bg-[#023347] gap-3 py-3 px-3 rounded-2xl '>
-          <div><LuVegan size={50} color='#8aa0a9'/></div>
-          <h1 className='text-2xl font-semibold text-[#e0eded]'> UV Water Purifiers</h1>
-          <p className=' text-center text-[#afced5]'>Ultraviolet (UV) technology kills bacteria and viruses without altering essential minerals and thsi.</p>
-        </div>
-
-        <div className='flex flex-col items-center bg-[#023347] gap-3 py-3 px-3 rounded-2xl text-white'>
-          <div><RiCopperCoinFill size={50} color='#8aa0a9'/></div>
-          <h1 className='text-2xl font-semibold text-[#e0eded]'>RO+UV+UF Purifiers</h1>
-          <p className=' text-center text-[#afced5]'>A multi-stage purification system that combines RO, UV, and UF for complete water safety and widely used.</p>
+        <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          {[
+            {
+              icon: "🦠",
+              title: "99.9% Purification",
+              desc: "Removes bacteria, viruses & heavy metals",
+            },
+            {
+              icon: "🌊",
+              title: "Smart Taste Adjuster",
+              desc: "MTDS ensures better taste & balanced minerals",
+            },
+            {
+              icon: "💧",
+              title: "Advanced RO+UV+UF",
+              desc: "Purification for all types of water sources",
+            },
+            {
+              icon: "🏅",
+              title: "Trusted & Certified",
+              desc: "Recommended by IMA, trusted by millions",
+            },
+          ].map((feature, index) => (
+            <div
+              key={index}
+              className="flex flex-col items-center bg-white p-6 rounded-xl shadow-md transform transition-all duration-300 hover:scale-105"
+            >
+              <span className="text-5xl">{feature.icon}</span>
+              <h2 className="text-xl font-semibold text-gray-800 mt-3">
+                {feature.title}
+              </h2>
+              <p className="text-gray-600 text-center mt-2">{feature.desc}</p>
+            </div>
+          ))}
         </div>
       </div>
-     </div>
-     
-     <div className='mt-32'>
-     <div class="max-w-4xl mx-5 sm:mx-10  lg:mx-auto p-6 bg-white rounded-lg shadow-md">
-    <h2 class="text-4xl text-center font-bold  mb-10">Features That Make a Difference</h2>
-    <ul class="space-y-4">
-        <li class="flex items-start">
-            <span class="text-3xl mr-3">🛡</span>
-            <div>
-                <strong class="text-lg">Multi-Stage Purification</strong>
-                <p class="text-gray-700">– RO, UV, and UF technologies ensure pure drinking water.</p>
-            </div>
-        </li>
-        <li class="flex items-start">
-            <span class="text-3xl mr-3">⚡</span>
-            <div>
-                <strong class="text-lg">Active Copper & Zinc Technology</strong>
-                <p class="text-gray-700">– Enhances immunity and improves water quality.</p>
-            </div>
-        </li>
-        <li class="flex items-start">
-            <span class="text-3xl mr-3">🌿</span>
-            <div>
-                <strong class="text-lg">Mineral Guard</strong>
-                <p class="text-gray-700">– Retains calcium & magnesium for better health.</p>
-            </div>
-        </li>
-        <li class="flex items-start">
-            <span class="text-3xl mr-3">💡</span>
-            <div>
-                <strong class="text-lg">Smart LED Indicators</strong>
-                <p class="text-gray-700">– Alerts for filter replacement & tank full status.</p>
-            </div>
-        </li>
-        <li class="flex items-start">
-            <span class="text-3xl mr-3">♻</span>
-            <div>
-                <strong class="text-lg">Energy-Saving Mode</strong>
-                <p class="text-gray-700">– Auto shut-off for power efficiency.</p>
-            </div>
-        </li>
-    </ul>
-</div>
-     </div>
 
-     <div className="bg-[#023347] text-white p-6 rounded-lg shadow-lg px-16 mt-24 py-16">
-      <h1 className="text-3xl sm:text-4xl font-bold mb-4">Why Safe Water Matters?</h1>
-      <div className="mb-10">
-        🚨 Unsafe water can cause serious health issues like waterborne diseases, 
-        digestive problems, and long-term health risks. AquaShiled’s advanced filtration
-        ensures every sip is pure, safe, and healthy for you and your family.
+      <div className="mt-28">
+        <h1 className="text-4xl font-semibold text-center text-gray-800">
+          Our Water Purifiers
+        </h1>
+
+        <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          {[
+            {
+              icon: <FaHandHoldingWater size={50} className="text-blue-700" />,
+              title: "RO Water Purifiers",
+              desc: "Removes dissolved salts, heavy metals, and harmful chemicals.",
+            },
+            {
+              icon: <LuVegan size={50} className="text-green-700" />,
+              title: "UV Water Purifiers",
+              desc: "Kills bacteria and viruses without altering essential minerals.",
+            },
+            {
+              icon: <RiCopperCoinFill size={50} className="text-orange-700" />,
+              title: "RO+UV+UF Purifiers",
+              desc: "Combines RO, UV, and UF for complete water safety.",
+            },
+          ].map((item, index) => (
+            <div
+              key={index}
+              className="flex flex-col items-center bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition"
+            >
+              {item.icon}
+              <h2 className="text-2xl font-semibold mt-3 text-gray-800">
+                {item.title}
+              </h2>
+              <p className="text-center text-gray-600 mt-2">{item.desc}</p>
+            </div>
+          ))}
+        </div>
       </div>
-      <ul className="list-none space-y-4 grid grid-cols-1 md:grid-cols-2 gap-4">
-        <li className="bg-[#0b3a4f] flex items-center p-3 rounded-lg shadow-md h-16">
-          <RiNumber1 className="text-white mr-2" />
-          <p className="text-start text-[#afced5] text-sm">
-            98% of households reported improved health after using AquaShiled
-          </p>
-        </li>
-        <li className="bg-[#0b3a4f] flex items-center p-3 rounded-lg shadow-md h-16">
-          <RiNumber2 className="text-white mr-2" />
-          <p className="text-start text-[#afced5] text-sm">
-            India’s most trusted water purifier brand – Over 30 million customers
-          </p>
-        </li>
-        <li className="bg-[#0b3a4f] flex items-center p-3 rounded-lg shadow-md h-16">
-          <RiNumber3 className="text-white mr-2" />
-          <p className="text-start text-[#afced5] text-sm">
-            Advanced filtration technology for pure water.
-          </p>
-        </li>
-        <li className="bg-[#0b3a4f] flex items-center p-3 rounded-lg shadow-md h-16">
-          <RiNumber4 className="text-white mr-2" />
-          <p className="text-start text-[#afced5] text-sm">
-            Trusted by millions for safe drinking water.
-          </p>
-        </li>
-      </ul>
-    </div>
 
-    <div className='mt-28 w-full mx-auto text-center'>
-      <h1 className='text-3xl sm:text-4xl font-bold'>🎯 Benefits of AquaShield</h1>
-      <div className='my-10 mx-5 sm:mx-0'>
-        <ul className='list-none space-y-3 flex flex-col items-center'>
-          <li>🔹 Safe & Healthy Water – Purifies water automatically for drinking & industrial use.</li>
-          <li>🔹 Pure Water – Reduces the risk of waterborne diseases.</li>
-          <li>🔹 Real-Time Monitoring – Tracks water quality & consumption levels.</li>
-          <li>🔹 Energy-Efficient – Saves power with automatic shut-off & smart sensors.</li>
-          <li>🔹 Cost-Effective – Reduces water wastage & maintenance costs.</li>
+      <div className="mt-32 max-w-4xl mx-auto bg-white rounded-2xl shadow-lg p-10 transition-all duration-300 hover:shadow-xl">
+        <h2 className="text-4xl text-center font-bold text-gray-900 mb-12">
+          Features That Make a Difference
+        </h2>
+        <ul className="space-y-6">
+          {[
+            {
+              icon: "🛡",
+              title: "Multi-Stage Purification",
+              desc: "RO, UV, and UF technologies ensure pure drinking water.",
+            },
+            {
+              icon: "⚡",
+              title: "Active Copper & Zinc Technology",
+              desc: "Enhances immunity and improves water quality.",
+            },
+            {
+              icon: "🌿",
+              title: "Mineral Guard",
+              desc: "Retains calcium & magnesium for better health.",
+            },
+            {
+              icon: "💡",
+              title: "Smart LED Indicators",
+              desc: "Alerts for filter replacement & tank full status.",
+            },
+            {
+              icon: "♻",
+              title: "Energy-Saving Mode",
+              desc: "Auto shut-off for power efficiency.",
+            },
+          ].map((feature, index) => (
+            <li
+              key={index}
+              className="flex items-center bg-gray-100 p-4 rounded-xl shadow-sm transition-transform duration-300 hover:scale-105"
+            >
+              <span className="text-4xl mr-4">{feature.icon}</span>
+              <div>
+                <h3 className="text-lg font-semibold text-gray-800">
+                  {feature.title}
+                </h3>
+                <p className="text-gray-600">{feature.desc}</p>
+              </div>
+            </li>
+          ))}
         </ul>
       </div>
-    </div>
-    </div>
-  )
-}
 
-export default Home
+      <div className="bg-blue-50 text-gray-800 p-8 rounded-lg shadow-lg mt-24 text-center">
+        <h1 className="text-3xl sm:text-4xl font-bold mb-4">
+          Why Safe Water Matters?
+        </h1>
+        <p className="mb-6 text-lg">
+          🚨 Unsafe water can cause serious health issues like waterborne
+          diseases and digestive problems. AquaShield’s advanced filtration
+          ensures every sip is **pure, safe, and healthy**.
+        </p>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {[
+            {
+              icon: <RiNumber1 className="text-blue-700" />,
+              text: "98% of households reported improved health after using AquaShield",
+            },
+            {
+              icon: <RiNumber2 className="text-green-700" />,
+              text: "India’s most trusted water purifier brand – Over 30 million customers",
+            },
+            {
+              icon: <RiNumber3 className="text-orange-700" />,
+              text: "Advanced filtration technology for pure water.",
+            },
+            {
+              icon: <RiNumber4 className="text-purple-700" />,
+              text: "Trusted by millions for safe drinking water.",
+            },
+          ].map((item, index) => (
+            <div
+              key={index}
+              className="flex items-center p-3 rounded-lg bg-white shadow-md"
+            >
+              {item.icon}
+              <p className="text-gray-700 ml-3">{item.text}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Home;

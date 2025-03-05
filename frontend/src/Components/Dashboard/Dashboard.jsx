@@ -50,11 +50,9 @@ const Dashboard = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-blue-50 to-blue-100 text-gray-900 p-8">
+    <div className="min-h-screen text-gray-900 p-8">
       <div className="flex justify-between items-center mb-6">
-        <h1 className="text-4xl font-bold text-blue-700">
-          AquaShield Dashboard
-        </h1>
+        <h1 className="text-4xl font-bold text-blue-700">Dashboard</h1>
         <button
           className="px-5 py-2 bg-blue-600 text-white rounded-lg shadow-md hover:bg-blue-700 transition hover:cursor-pointer"
           onClick={() => setData(generateLogicalData())}
