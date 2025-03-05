@@ -11,8 +11,8 @@ const Navbar = () => {
         <div className='hidden sm:block'>
          <ul className='list-none flex gap-10'>
           <li className='cursor-pointer hover:scale-110 transition-all '><Link to='/'>Home</Link></li>
-          <li className='cursor-pointer hover:scale-110 transition-all '>About</li>
-          <li className='cursor-pointer hover:scale-110 transition-all '>Dashboard</li>
+          <li className='cursor-pointer hover:scale-110 transition-all '><Link to='/about'>About</Link></li>
+          <li className='cursor-pointer hover:scale-110 transition-all '><Link to='/dashboard'>Dashboard</Link></li>
          </ul>
         </div>
         </div>
